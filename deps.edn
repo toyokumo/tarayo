@@ -1,13 +1,13 @@
 {:paths ["src" "resources"]
 
  :deps
- {org.clojure/clojure {:mvn/version "1.12.5"}
+ {org.clojure/clojure {:mvn/version "1.12.7"}
   camel-snake-kebab/camel-snake-kebab {:mvn/version "0.4.3"}
   org.eclipse.angus/angus-mail {:mvn/version "2.0.5"}
-  commons-codec/commons-codec {:mvn/version "1.22.1"}
+  commons-codec/commons-codec {:mvn/version "1.23.0"}
   jakarta.mail/jakarta.mail-api {:mvn/version "2.1.5"}
   nano-id/nano-id {:mvn/version "1.1.0"}
-  org.apache.tika/tika-core {:mvn/version "3.3.2"}}
+  org.apache.tika/tika-core {:mvn/version "4.2.0"}}
 
  :aliases
  {:1.9 {:override-deps {org.clojure/clojure {:mvn/version "1.9.0"}}}
