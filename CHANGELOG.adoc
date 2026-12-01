@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file. This change
 
 == Unreleased (dev)
 
+=== Breaking
+* Java 17 or later is now required.
+** tika-core 4.x, which tarayo depends on, requires Java 17 or later.
+
+=== Changed
+* Bumped clojure to 1.12.7.
+* Bumped commons-codec to 1.23.0.
+* Bumped tika-core to 4.2.0.
+
 == 0.2.9
 
 === Changed
